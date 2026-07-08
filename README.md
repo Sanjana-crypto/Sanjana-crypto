@@ -6,6 +6,12 @@
 🔵 SOC Analyst Aspirant | Threat Hunter | SIEM Enthusiast | Blue Team Learner
 </h3>
 
+---
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=Sanjana-crypto&label=PROFILE+VIEWS&color=00bfff&style=plastic"/>
+</p>
+
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&center=true&vCenter=true&width=700&color=00BFFF&lines=Cybersecurity+Enthusiast;SOC+Analyst+in+Progress;Threat+Hunter;Blue+Team+Learner;Splunk+%7C+Python+%7C+Linux;Never+Stop+Learning+%F0%9F%92%99"/>
 </p>
@@ -120,20 +126,19 @@ Become a Professional SOC Analyst and Blue Team Specialist.
 
 # 📈 GitHub Stats
 
-(Add GitHub Stats Here)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sanjana-crypto&show_icons=true&theme=tokyonight&hide_border=true)
 
 ---
 
 # 🔥 GitHub Streak
 
-(Add Streak Here)
+![GitHub Streak](https://streak-stats.demolab.com?user=Sanjana-crypto&theme=tokyonight&hide_border=true)
 
 ---
 
 # 📊 Top Languages
 
-(Add Languages Card Here)
-
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjana-crypto&layout=compact&theme=tokyonight&hide_border=true)
 ---
 
 # 🐍 Contribution Snake
