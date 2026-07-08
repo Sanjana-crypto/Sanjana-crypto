@@ -1,4 +1,164 @@
-## Hi there 👋
+<h1 align="center">
+  👋 Hi, I'm Shadowbyte
+</h1>
+
+<h3 align="center">
+🔵 SOC Analyst Aspirant | Threat Hunter | SIEM Enthusiast | Blue Team Learner
+</h3>
+
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&center=true&vCenter=true&width=700&color=00BFFF&lines=Cybersecurity+Enthusiast;SOC+Analyst+in+Progress;Threat+Hunter;Blue+Team+Learner;Splunk+%7C+Python+%7C+Linux;Never+Stop+Learning+%F0%9F%92%99"/>
+</p>
+
+---
+
+# 💙 About Me
+
+🎓 AIML Graduate
+
+🛡️ Aspiring SOC Analyst
+
+🔍 Passionate about Threat Hunting
+
+📊 Learning SIEM Technologies
+
+🐧 Linux & Windows Security
+
+🌐 Networking Enthusiast
+
+🐍 Python Automation
+
+📚 Digital Forensics Learner
+
+💙 Goal:
+Become a Professional SOC Analyst and Blue Team Specialist.
+
+---
+
+# 🛡️ Cybersecurity Skills
+
+- SOC Operations
+- Threat Hunting
+- Incident Response
+- Log Analysis
+- Malware Basics
+- Digital Forensics
+- SIEM
+- Detection Engineering
+- MITRE ATT&CK
+- Networking
+- Windows Security
+- Linux Security
+
+---
+
+# 💻 Technologies & Tools
+
+🐍 Python
+
+🐧 Linux
+
+🪟 Windows
+
+📊 Splunk
+
+🛰️ Wireshark
+
+🌐 Nmap
+
+🧰 Burp Suite
+
+💣 Metasploit
+
+🛡️ Microsoft Sentinel
+
+⚡ Sysmon
+
+💻 Git
+
+🐳 Docker
+
+☁️ GitHub
+
+---
+
+# 📚 Currently Learning
+
+✔ Splunk
+
+✔ Microsoft Sentinel
+
+✔ Sysmon
+
+✔ Threat Hunting
+
+✔ Malware Analysis
+
+✔ Digital Forensics
+
+✔ Detection Engineering
+
+✔ Active Directory
+
+✔ Incident Response
+
+---
+
+# 🏆 Platforms
+
+🛡️ TryHackMe
+
+🛡️ Hack The Box
+
+🛡️ PortSwigger Academy
+
+🛡️ Kaggle
+
+🛡️ GitHub
+
+---
+
+# 📈 GitHub Stats
+
+(Add GitHub Stats Here)
+
+---
+
+# 🔥 GitHub Streak
+
+(Add Streak Here)
+
+---
+
+# 📊 Top Languages
+
+(Add Languages Card Here)
+
+---
+
+# 🐍 Contribution Snake
+
+(Add Snake Animation Here)
+
+---
+
+# 📫 Connect With Me
+
+💼 LinkedIn
+
+📧 Email
+
+💻 GitHub
+
+🛡️ TryHackMe
+
+🎯 Hack The Box
+
+---
+
+<h3 align="center">
+💙 "Defending Today. Securing Tomorrow."
+</h3>
 
 <!--
 **Sanjana-crypto/Sanjana-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
